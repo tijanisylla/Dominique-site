@@ -1,0 +1,27 @@
+node_modules
+.next
+out
+.env*.local
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
+out-fixtures
+out-credentials
+
+# Private references: never commit or deploy
+private-reference/
+*Diploma*
+*diploma*
+LSW*.pdf
+Letter*.pdf
+Dominique.Caldwell.resume.pdf
+Dominique_Caldwell_Resume.pdf
+
+# Netlify CLI state
+.netlify/
+
+# Portraits and the social preview built from them: not approved for public use yet.
+# They stay on this machine; the committed default (.env) shows placeholders.
+/public/portrait-*.jpg
+/public/social-preview.png
+/alternates/
