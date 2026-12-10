@@ -10,6 +10,7 @@ import {
 import { HowIWork } from "@/components/HowIWork";
 import { Gallery } from "@/components/Gallery";
 import { DocViewer } from "@/components/DocViewer";
+import { Monogram } from "@/components/Monogram";
 import { JsonLd } from "@/components/JsonLd";
 import { portraitStyle } from "@/lib/portrait";
 import { SocialLinks } from "@/components/SocialLinks";
@@ -64,9 +65,7 @@ export default function Home() {
       </a>
       <header className="site-header">
         <a className="brand" href="#top">
-          <span aria-hidden="true" className="brand-mark">
-            D
-          </span>
+          <Monogram className="brand-mark" />
           Dominique Caldwell
         </a>
         <nav aria-label="Primary">
@@ -425,8 +424,11 @@ export default function Home() {
 
       <footer className="site-footer">
         <div className="wrap footer-row">
-          <p>
+          <p className="footer-brand">
+            <Monogram className="footer-mark" />
+            <span>
             © {new Date().getFullYear()} {site.personName}, MSW, LSW · {site.location}
+            </span>
           </p>
           <SocialLinks compact />
         </div>
